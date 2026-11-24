@@ -1,0 +1,33 @@
+# Archivos de configuración y secretos
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Dependencias
+node_modules/
+vendor/
+
+# Archivos temporales y del sistema
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+
+# Archivos compilados
+bin/
+obj/
+build/
+dist/
+out/
+
+# Entornos virtuales Python
+.venv/
+venv/
+__pycache__/
+
+# Copias de seguridad reales: no subir a GitHub
+database/backups/*
+!database/backups/.gitkeep
