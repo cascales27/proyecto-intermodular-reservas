@@ -85,10 +85,15 @@ main {
 }
 
 .marca {
-    color: var(--color-blanco);
+    display: flex;
+    align-items: center;
     text-decoration: none;
-    font-size: 1.4rem;
-    font-weight: 700;
+}
+
+.marca img {
+    display: block;
+    width: 204px;
+    height: auto;
 }
 
 .navegacion ul {
