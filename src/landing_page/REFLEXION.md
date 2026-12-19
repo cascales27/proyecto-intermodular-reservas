@@ -175,6 +175,41 @@ El alumno participa en las decisiones, revisa las propuestas, comprende los camb
 \- **Commits relacionados:** `36cb8f6` (configuración de GitHub Pages) y `2cb6d8e` (documentación de la intervención).
 
 
+### Intervención 9. Corrección de accesibilidad y semántica HTML en la página de cronología
+
+- **Herramienta:** ChatGPT y Nu HTML Checker (W3C).
+- **Objetivo:** corregir un aviso de validación relacionado con una sección sin encabezado.
+- **Contexto:** durante la validación de `cronologia.html`, W3C detectó que la sección que agrupaba las fases del proyecto carecía de un encabezado identificativo.
+- **Propuesta:** incorporar un encabezado semántico con la clase CSS `.sr-only`, de forma que estuviera disponible para tecnologías de asistencia sin alterar el diseño visual.
+- **Decisión:** se aceptó la propuesta y se añadió el encabezado «Fases de nuestro proceso de trabajo», junto con la regla CSS correspondiente.
+- **Justificación:** mejorar la estructura semántica y la accesibilidad de la página sin introducir elementos visuales innecesarios.
+- **Comprobación:** se publicó el cambio mediante GitHub Actions y se repitió la validación de W3C sobre la página publicada. El resultado fue cero errores y cero avisos.
+- **Commit relacionado:** `b304e5d`.
+
+### Intervención 10. Revisión semántica y validación de la página de contacto
+
+- **Herramienta:** ChatGPT y Nu HTML Checker (W3C).
+- **Objetivo:** resolver los avisos detectados durante la validación de `contacto.html`.
+- **Contexto:** el validador señaló que un contenedor exterior utilizaba un elemento `section` sin encabezado propio y mostró tres mensajes informativos por el uso de barras finales en elementos `input`.
+- **Propuesta:** sustituir el contenedor exterior por un elemento `div` y eliminar las barras finales innecesarias de los campos `input`.
+- **Decisión:** se aceptaron ambas correcciones después de revisar la estructura HTML.
+- **Justificación:** utilizar los elementos semánticos adecuados y mantener un HTML limpio, sin alterar el funcionamiento del formulario.
+- **Participación del alumno:** se conservó íntegramente el formulario desarrollado por el alumno, incluidos sus atributos de validación, el destino del envío y los comentarios que identifican el código propio sin IA.
+- **Comprobación:** se publicó el cambio mediante GitHub Actions y se repitió la validación W3C. El resultado fue cero errores y cero avisos.
+- **Commit relacionado:** `2e93d3a`.
+
+### Intervención 11. Validación y mejora de accesibilidad del CSS
+
+- **Herramienta:** ChatGPT y W3C CSS Validation Service.
+- **Objetivo:** comprobar la validez de la hoja de estilos y corregir una propiedad obsoleta.
+- **Contexto:** la primera validación confirmó que el CSS era válido, pero detectó un aviso por el uso de la propiedad `clip` en la clase `.sr-only`.
+- **Propuesta:** sustituir `clip: rect(0, 0, 0, 0)` por `clip-path: inset(50%)`.
+- **Decisión:** se aceptó la modificación tras revisar el cambio y comprobar que se limitaba a esa propiedad.
+- **Justificación:** modernizar la técnica de ocultación visual utilizada para mantener disponible el encabezado para tecnologías de asistencia.
+- **Comprobación:** se publicó el cambio mediante GitHub Actions y se repitió la validación CSS. El resultado fue cero errores y dos avisos informativos relativos a variables CSS.
+- **Commit relacionado:** `0301902`.
+
+
 
 \## 3. Reflexión personal
 
@@ -188,8 +223,7 @@ Durante el desarrollo se han revisado y probado las soluciones propuestas, espec
 
 
 
-Este registro se ampliará durante las siguientes fases, incluyendo las intervenciones relacionadas con la revisión de accesibilidad, la validación técnica, las pruebas de funcionamiento y la preparación de las evidencias finales del proyecto.
-
+Este registro podrá ampliarse durante las siguientes fases con nuevas intervenciones relacionadas con las pruebas finales, la optimización y la preparación de las evidencias de entrega.
 
 
 \## 4. Evidencias y trazabilidad
@@ -206,6 +240,9 @@ Los cambios se relacionan con los commits correspondientes del repositorio GitHu
 - **Commit `36cb8f6`:** configuración del despliegue mediante GitHub Pages.
 - **Commit `2cb6d8e`:** documentación de la intervención de publicación.
 - **Commit `5b67184`:** actualización de la trazabilidad de GitHub Pages.
+- **Commit `b304e5d`:** mejora de accesibilidad y validación semántica de la página de cronología.
+- **Commit `2e93d3a`:** corrección semántica y validación HTML de la página de contacto.
+- **Commit `0301902`:** modernización de la ocultación visual accesible y validación CSS mediante W3C.
 
 Se incorporarán nuevas evidencias y referencias a los commits a medida que avance el proyecto.
 
