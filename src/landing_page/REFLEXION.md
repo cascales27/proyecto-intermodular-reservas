@@ -209,6 +209,29 @@ El alumno participa en las decisiones, revisa las propuestas, comprende los camb
 - **Comprobación:** se publicó el cambio mediante GitHub Actions y se repitió la validación CSS. El resultado fue cero errores y dos avisos informativos relativos a variables CSS.
 - **Commit relacionado:** `0301902`.
 
+### Intervención 12. Incorporación de la identidad visual y el favicon
+
+- **Herramienta:** ChatGPT y recursos gráficos del proyecto.
+- **Objetivo:** completar la identidad visual de Atrio Sistemas en las cuatro páginas de la landing page.
+- **Contexto:** durante las comprobaciones de la web publicada se detectó que el encabezado todavía utilizaba el nombre de la empresa como texto y que el navegador solicitaba un favicon que no estaba disponible.
+- **Propuesta:** incorporar el logotipo corporativo en formato SVG y crear un favicon SVG con los colores de la identidad visual.
+- **Decisión:** se incorporó el logotipo blanco en las cuatro páginas, se adaptó su presentación mediante CSS y se añadió el favicon a los documentos HTML.
+- **Justificación:** reforzar la coherencia visual de la web, mejorar su identificación en las pestañas del navegador y resolver la solicitud fallida de `/favicon.ico`.
+- **Comprobación:** se revisó el resultado en local y, tras publicar los cambios mediante GitHub Actions, se comprobó la identidad visual y la desaparición del error del favicon en la web publicada.
+- **Commit relacionado:** `6de19a0`.
+
+### Intervención 13. Auditoría final de rendimiento, accesibilidad y calidad con Lighthouse
+
+- **Herramienta:** Google Lighthouse 13.5.0 integrado en las herramientas de desarrollo del navegador.
+- **Objetivo:** evaluar el rendimiento, la accesibilidad, las buenas prácticas y el posicionamiento SEO de las cuatro páginas publicadas.
+- **Contexto:** una vez completadas las correcciones HTML y CSS y publicada la identidad visual, se realizó una auditoría sobre la versión accesible mediante GitHub Pages.
+- **Procedimiento:** se ejecutaron auditorías en modo navegación y dispositivo móvil, con emulación Moto G Power y limitación de red Slow 4G. Se analizaron las categorías Performance, Accessibility, Best Practices y SEO.
+- **Resultado:** las cuatro páginas obtuvieron una puntuación de 100 sobre 100 en las cuatro categorías.
+- **Métricas observadas:** First Contentful Paint y Largest Contentful Paint entre 0,9 y 1 segundo; Total Blocking Time entre 0 y 10 ms; y Cumulative Layout Shift de 0.
+- **Comprobación:** se realizaron las auditorías de `index.html`, `proyecto-reservas.html`, `cronologia.html` y `contacto.html`. Se guardaron las cuatro capturas de resultados en `proceso/validacion/`.
+- **Observaciones:** Lighthouse también mostró algunas oportunidades de mejora en los diagnósticos, como declarar dimensiones explícitas en determinadas imágenes y revisar tareas largas del hilo principal. Estas observaciones no impidieron obtener las puntuaciones indicadas.
+
+
 
 
 \## 3. Reflexión personal
@@ -223,7 +246,7 @@ Durante el desarrollo se han revisado y probado las soluciones propuestas, espec
 
 
 
-Este registro podrá ampliarse durante las siguientes fases con nuevas intervenciones relacionadas con las pruebas finales, la optimización y la preparación de las evidencias de entrega.
+Este registro recoge las principales intervenciones realizadas durante el desarrollo y la validación de la landing page. Las decisiones se han contrastado con el resultado obtenido y se han documentado mediante evidencias y commits para mantener la trazabilidad del trabajo.
 
 
 \## 4. Evidencias y trazabilidad
@@ -243,6 +266,7 @@ Los cambios se relacionan con los commits correspondientes del repositorio GitHu
 - **Commit `b304e5d`:** mejora de accesibilidad y validación semántica de la página de cronología.
 - **Commit `2e93d3a`:** corrección semántica y validación HTML de la página de contacto.
 - **Commit `0301902`:** modernización de la ocultación visual accesible y validación CSS mediante W3C.
+- **Commit `6de19a0`:** incorporación del logotipo corporativo, favicon y adaptación visual de las cuatro páginas.
 
 Se incorporarán nuevas evidencias y referencias a los commits a medida que avance el proyecto.
 
