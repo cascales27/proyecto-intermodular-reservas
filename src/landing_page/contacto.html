@@ -49,7 +49,7 @@
         </p>
     </section>
 
-    <section class="informacion-contacto">
+    <div class="informacion-contacto">
 
         <article class="mensaje-contacto">
             <h2>Cuéntanos qué necesitas</h2>
@@ -72,9 +72,9 @@
 
             <form action="https://morning-paper-a0fc.contry-1990.workers.dev" method="POST">
               <label for="name">Nombre:</label>
-              <input type="text" id="name" name="nombre" pattern="[A-Za-zÁÉÍÓÚÜÑáéíóúüñ ]{2,}" required />
+              <input type="text" id="name" name="nombre" pattern="[A-Za-zÁÉÍÓÚÜÑáéíóúüñ ]{2,}" required >
               <label for="mail">Correo electrónico:</label>
-              <input type="email" id="mail" name="email" required />
+              <input type="email" id="mail" name="email" required >
               <label for="motivo">Motivo de contacto</label>
               <select  id="motivo" name="motivo" required>
                <option value="" disabled selected>Selecciona un motivo</option>
@@ -85,7 +85,7 @@
             <label for="mensaje">Cuéntanos tu proyecto: </label>
             <textarea id="mensaje" name="mensaje" minlength="10" required></textarea> 
             <label for="privacidad">He leído y acepto la política de privacidad:</label>
-              <input type="checkbox" id="privacidad" name="privacidad" required />
+              <input type="checkbox" id="privacidad" name="privacidad" required >
               <button type="submit">Enviar solicitud</button>
             </form>
 
@@ -93,7 +93,7 @@
 
         </section>
 
-    </section>
+    </div>
 
 </main>
 
