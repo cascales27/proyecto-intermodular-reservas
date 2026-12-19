@@ -152,6 +152,30 @@ El alumno participa en las decisiones, revisa las propuestas, comprende los camb
 
 
 
+\### Intervención 8. Configuración y publicación mediante GitHub Pages
+
+
+
+\- \*\*Herramienta:\*\* ChatGPT.
+
+\- \*\*Objetivo:\*\* publicar la landing page en Internet para comprobar su funcionamiento fuera del entorno local.
+
+\- \*\*Contexto:\*\* el proyecto se encontraba dentro de `src/landing\_page/` y el repositorio ya estaba alojado en GitHub.
+
+\- \*\*Propuesta:\*\* utilizar GitHub Pages con un flujo de trabajo de GitHub Actions.
+
+\- \*\*Decisión:\*\* seleccionar la publicación mediante GitHub Actions y adaptar el archivo `.github/workflows/static.yml` para utilizar exclusivamente la carpeta `src/landing\_page/`.
+
+\- \*\*Justificación:\*\* mantener la estructura original del repositorio y evitar publicar documentación y otros archivos ajenos a la landing page.
+
+\- \*\*Comprobación:\*\* el flujo de GitHub Actions finalizó correctamente. Se verificó la carga de la web publicada, la navegación entre las cuatro páginas y el envío del formulario al backend de pruebas.
+
+\- \*\*Resultado:\*\* publicación accesible mediante HTTPS en `https://cascales27.github.io/proyecto-intermodular-reservas/`.
+
+\- \*\*Commit relacionado:\*\* pendiente de registrar.
+
+
+
 \## 3. Reflexión personal
 
 
