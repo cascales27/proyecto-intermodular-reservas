@@ -188,7 +188,7 @@ Durante el desarrollo se han revisado y probado las soluciones propuestas, espec
 
 
 
-Este registro se ampliará durante las siguientes fases, incluyendo las intervenciones relacionadas con las páginas interiores, accesibilidad, validación y publicación.
+Este registro se ampliará durante las siguientes fases, incluyendo las intervenciones relacionadas con la revisión de accesibilidad, la validación técnica, las pruebas de funcionamiento y la preparación de las evidencias finales del proyecto.
 
 
 
@@ -196,17 +196,16 @@ Este registro se ampliará durante las siguientes fases, incluyendo las interven
 
 
 
-Los cambios se relacionarán con los commits correspondientes del repositorio GitHub.
+Los cambios se relacionan con los commits correspondientes del repositorio GitHub, permitiendo seguir la evolución del proyecto.
 
-
-
-\- \*\*Commit `6a31806`:\*\* documentación inicial de la identidad, referencias y proceso.
-
-\- \*\*Commit `91cb2e8`:\*\* desarrollo de la portada responsive y menú hamburguesa.
-
-
+- **Commit `6a31806`:** documentación inicial de la identidad, referencias y proceso.
+- **Commit `91cb2e8`:** desarrollo de la portada responsive y menú hamburguesa.
+- **Commit `842d0cb`:** recuperación y actualización de la reflexión sobre el uso de IA.
+- **Commit `cd0f81c`:** desarrollo de las páginas de producto, proceso y contacto.
+- **Commit `b298ef7`:** consolidación de estilos responsive y organización del CSS.
+- **Commit `36cb8f6`:** configuración del despliegue mediante GitHub Pages.
+- **Commit `2cb6d8e`:** documentación de la intervención de publicación.
+- **Commit `5b67184`:** actualización de la trazabilidad de GitHub Pages.
 
 Se incorporarán nuevas evidencias y referencias a los commits a medida que avance el proyecto.
-
-
 
