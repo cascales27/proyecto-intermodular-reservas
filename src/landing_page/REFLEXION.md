@@ -172,7 +172,7 @@ El alumno participa en las decisiones, revisa las propuestas, comprende los camb
 
 \- \*\*Resultado:\*\* publicación accesible mediante HTTPS en `https://cascales27.github.io/proyecto-intermodular-reservas/`.
 
-\- \*\*Commit relacionado:\*\* pendiente de registrar.
+\- **Commits relacionados:** `36cb8f6` (configuración de GitHub Pages) y `2cb6d8e` (documentación de la intervención).
 
 
 
