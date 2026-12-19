@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description"
+            content="Atrio Sistemas desarrolla soluciones digitales para gestionar espacios, recursos, horarios y reservas.">
+        <meta name="author" content="Atrio Sistemas">
+        <title>Atrio Sistemas | Gestión inteligente de espacios</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+    <header class="cabecera">
+    <div class="contenedor cabecera-contenido">
+
+        <a href="index.html" class="marca">
+            Atrio Sistemas
+        </a>
+
+        <button class="menu-toggle"
+        type="button"
+        aria-label="Abrir menú de navegación"
+        aria-expanded="false"
+        aria-controls="menu-principal">
+    <span></span>
+    <span></span>
+    <span></span>
+</button>
+
+<nav class="navegacion" id="menu-principal" aria-label="Navegación principal">
+    <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="proyecto-reservas.html">Atrio Reservas</a></li>
+        <li><a href="cronologia.html">Proceso</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+</nav>
+
+    </div>
+</header>
+<main class="contenedor contenido-contacto">
+
+    <section class="presentacion-producto">
+        <h1>Hablemos de tu proyecto</h1>
+
+        <p>
+            ¿Necesitas organizar mejor los espacios, recursos y reservas
+            de tu organización? En Atrio Sistemas podemos ayudarte.
+        </p>
+    </section>
+
+    <section class="informacion-contacto">
+
+        <article class="mensaje-contacto">
+            <h2>Cuéntanos qué necesitas</h2>
+
+            <p>
+                Queremos conocer las necesidades de tu organización
+                para ofrecerte una solución adaptada a tu forma de trabajar.
+            </p>
+
+            <p>
+                Utiliza el formulario para explicarnos tu proyecto
+                y nos pondremos en contacto contigo.
+            </p>
+        </article>
+
+        <section class="formulario-contacto">
+            <h2>Solicita información</h2>
+
+            <!-- INICIO CÓDIGO PROPIO SIN IA -->
+
+            <form action="https://morning-paper-a0fc.contry-1990.workers.dev" method="POST">
+              <label for="name">Nombre:</label>
+              <input type="text" id="name" name="nombre" pattern="[A-Za-zÁÉÍÓÚÜÑáéíóúüñ ]{2,}" required />
+              <label for="mail">Correo electrónico:</label>
+              <input type="email" id="mail" name="email" required />
+              <label for="motivo">Motivo de contacto</label>
+              <select  id="motivo" name="motivo" required>
+               <option value="" disabled selected>Selecciona un motivo</option>
+               <option value="informacion-general">Información general</option>
+               <option value="solicitar-presupuesto">Solicitar presupuesto</option> 
+               <option value="soporte-o-consulta">Soporte o consulta</option>  
+            </select>
+            <label for="mensaje">Cuéntanos tu proyecto: </label>
+            <textarea id="mensaje" name="mensaje" minlength="10" required></textarea> 
+            <label for="privacidad">He leído y acepto la política de privacidad:</label>
+              <input type="checkbox" id="privacidad" name="privacidad" required />
+              <button type="submit">Enviar solicitud</button>
+            </form>
+
+            <!-- FIN CÓDIGO PROPIO SIN IA -->
+
+        </section>
+
+    </section>
+
+</main>
+
+<footer class="pie-pagina">
+    <div class="contenedor pie-contenido">
+
+        <p class="pie-marca">Atrio Sistemas</p>
+
+        <p>
+            Cada espacio, mejor organizado.
+        </p>
+
+        <p class="copyright">
+            © 2026 Atrio Sistemas. Todos los derechos reservados.
+        </p>
+
+    </div>
+</footer>
+<script src="js/menu.js"></script>
+    </body>
+</html>
