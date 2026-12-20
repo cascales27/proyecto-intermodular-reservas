@@ -231,6 +231,13 @@ El alumno participa en las decisiones, revisa las propuestas, comprende los camb
 - **Comprobación:** se realizaron las auditorías de `index.html`, `proyecto-reservas.html`, `cronologia.html` y `contacto.html`. Se guardaron las cuatro capturas de resultados en `proceso/validacion/`.
 - **Observaciones:** Lighthouse también mostró algunas oportunidades de mejora en los diagnósticos, como declarar dimensiones explícitas en determinadas imágenes y revisar tareas largas del hilo principal. Estas observaciones no impidieron obtener las puntuaciones indicadas.
 
+### Intervención 14. Optimización de la estabilidad visual mediante dimensiones de imagen
+
+- **Problema detectado:** Lighthouse identificó imágenes sin dimensiones explícitas. En la portada se registró un CLS de 0,018, asociado al espacio no reservado para el logotipo.
+- **Decisión:** declarar las dimensiones intrínsecas del logotipo SVG (`width="204"` y `height="64"`) en las cuatro páginas HTML.
+- **Implementación:** se actualizaron `index.html`, `proyecto-reservas.html`, `cronologia.html` y `contacto.html`.
+- **Resultado esperado:** reservar el espacio del logotipo antes de su carga y reducir posibles desplazamientos del contenido (CLS).
+- **Verificación:** las cuatro etiquetas se comprobaron mediante PowerShell y `git diff --check` no detectó errores.
 
 
 
