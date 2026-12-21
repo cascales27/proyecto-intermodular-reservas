@@ -240,20 +240,56 @@ El alumno participa en las decisiones, revisa las propuestas, comprende los camb
 - **Verificación:** las cuatro etiquetas se comprobaron mediante PowerShell y `git diff --check` no detectó errores.
 
 
+### Intervención 15. Incorporación de la tabla de planificación del proyecto
+
+- **Problema detectado:** la página de cronología mostraba las fases mediante tarjetas visuales, pero no incluía la tabla HTML exigida en el enunciado.
+- **Decisión:** conservar las cuatro tarjetas y añadir una tabla semántica con las columnas fase, descripción, fecha de inicio, fecha fin y estado.
+- **Implementación:** se incorporaron los elementos `table`, `caption`, `thead`, `tbody`, `th` y `td`, con cuatro filas correspondientes a las fases del proceso.
+- **Adaptación responsive:** se creó un contenedor con desplazamiento horizontal para mantener la legibilidad de la tabla en dispositivos móviles.
+- **Resultado:** se mantiene el diseño visual original y se incorpora la información estructurada requerida.
+- **Archivos modificados:** `cronologia.html` y `css/style.css`.
+
+
+### Intervención 16. Ampliación de la portada con comparativa y preguntas frecuentes
+
+- **Herramienta:** ChatGPT.
+- **Objetivo:** completar la portada con nuevas secciones de contenido profesional, de acuerdo con los requisitos de Camino B.
+- **Contexto:** la portada ya incluía la presentación principal, las características del producto y una llamada a la acción, pero necesitaba incorporar al menos tres secciones adicionales de las propuestas en el enunciado, además del hero y los servicios.
+- **Propuesta:** añadir una comparativa entre la gestión manual de recursos y la organización mediante Atrio Reservas, junto con un apartado de preguntas frecuentes.
+- **Decisión:** se aceptó la propuesta y se incorporaron ambas secciones antes de la llamada a la acción final.
+- **Criterio de contenido:** se utilizaron las funcionalidades descritas en la página del producto, evitando inventar estadísticas, clientes, integraciones o prestaciones no documentadas.
+- **Implementación HTML:** la comparativa se estructuró mediante elementos `section` y `article`. Las cinco preguntas frecuentes utilizan los elementos nativos `details` y `summary`, por lo que su funcionamiento no depende de JavaScript.
+- **Implementación CSS:** se reutilizaron las variables de color, tipografía, espaciado y bordes del sistema de diseño. La comparativa utiliza CSS Grid en escritorio y una única columna en dispositivos móviles. Se añadieron estados de foco visibles para las preguntas desplegables.
+- **Comprobación:** se verificó visualmente la portada en escritorio y en móvil (360–390 píxeles). Se comprobó la distribución de las tarjetas, la ausencia de desplazamiento horizontal, la apertura y cierre de las cinco preguntas, la posición de la llamada a la acción y el funcionamiento del menú hamburguesa.
+- **Resultado:** la portada incorpora las secciones de comparativa y preguntas frecuentes, mantiene su coherencia visual y se adapta correctamente a los dispositivos móviles.
+- **Archivos modificados:** `index.html` y `css/style.css`.
+
+### Intervención 17. Incorporación del Aviso Legal y actualización del pie de página
+
+- **Herramienta:** ChatGPT.
+- **Objetivo:** completar los elementos comunes de navegación y contenido legal de la web, siguiendo los requisitos del proyecto.
+- **Contexto:** las páginas necesitaban incorporar un pie de página común con información corporativa, enlaces a redes sociales y acceso al Aviso Legal. También era necesario disponer de una página específica para este último contenido.
+- **Propuesta:** crear `aviso-legal.html` y unificar el pie de página de las cinco páginas de la web.
+- **Decisión:** se aceptó la propuesta, manteniendo la identidad visual y la estructura de navegación existentes.
+- **Implementación HTML:** se creó `aviso-legal.html` con información sobre el carácter ficticio y académico de Atrio Sistemas, la finalidad demostrativa del sitio, las condiciones de uso, la propiedad intelectual, los enlaces externos y la protección de datos.
+- **Actualización del pie de página:** se incorporaron la identidad corporativa, el copyright, los enlaces a Instagram y LinkedIn y el acceso al Aviso Legal en las cinco páginas. Los enlaces externos se configuraron para abrirse en una pestaña nueva mediante `target="_blank"` y `rel="noopener noreferrer"`.
+- **Comprobación:** se revisaron visualmente las cinco páginas en escritorio y móvil. Se comprobó el funcionamiento de los enlaces a redes sociales y la navegación hacia el Aviso Legal desde los pies de página.
+- **Resultado:** las cinco páginas disponen de un pie de página común y la web incorpora una página específica de Aviso Legal. La nueva página y los cambios quedan preparados para su publicación.
+- **Archivos modificados:** `aviso-legal.html`, `index.html`, `proyecto-reservas.html`, `cronologia.html` y `contacto.html`.
 
 \## 3. Reflexión personal
 
 
 
-La inteligencia artificial se está utilizando como apoyo, pero las decisiones finales corresponden al alumno. Se contrastan las propuestas, se revisa su adecuación al enunciado y se evita incorporar cambios que no se comprendan o que puedan perjudicar el proyecto.
+La inteligencia artificial se ha utilizado como herramienta de apoyo durante el desarrollo de la landing page, principalmente para analizar requisitos, proponer soluciones de diseño, mejorar la estructura HTML y CSS, revisar la accesibilidad y detectar posibles problemas.
 
+Las propuestas recibidas no se han incorporado automáticamente. Se han contrastado con el enunciado de la actividad, con las características reales del proyecto y con los resultados obtenidos durante las pruebas. Las decisiones finales sobre qué cambios aceptar, modificar o descartar han correspondido al alumno.
 
+El desarrollo ha requerido revisar y comprobar las páginas en distintos tamaños de pantalla, verificar la navegación, probar los elementos interactivos y realizar validaciones de HTML, CSS y rendimiento. También se han corregido problemas detectados durante el proceso, conservando copias de seguridad cuando ha sido necesario.
 
-Durante el desarrollo se han revisado y probado las soluciones propuestas, especialmente en la adaptación responsive y el funcionamiento del menú de navegación.
+La IA ha permitido agilizar determinadas tareas y explorar alternativas, pero ha sido necesario comprender el código, comprobar su funcionamiento y mantener la coherencia del proyecto. Se ha prestado especial atención a no incorporar funcionalidades, datos o prestaciones ficticias que no estuvieran justificadas por el alcance de Atrio Sistemas.
 
-
-
-Este registro recoge las principales intervenciones realizadas durante el desarrollo y la validación de la landing page. Las decisiones se han contrastado con el resultado obtenido y se han documentado mediante evidencias y commits para mantener la trazabilidad del trabajo.
+Este registro recoge las principales intervenciones realizadas durante el desarrollo y la validación de la landing page. Las decisiones y los cambios se documentan mediante evidencias y commits para mantener la trazabilidad del trabajo.
 
 
 \## 4. Evidencias y trazabilidad

@@ -158,7 +158,7 @@ Estas webs se utilizarán como inspiración, sin reproducir directamente sus dis
 
 
 
-Las capturas de las tres referencias se incorporarán posteriormente a `proceso/referencias/` como evidencias del Camino B.
+Las capturas de las tres referencias se encuentran guardadas en `proceso/referencias/` como evidencias del Camino B.
 
 
 
@@ -177,4 +177,24 @@ Las capturas de las tres referencias se incorporarán posteriormente a `proceso/
 5\. La web debe funcionar correctamente en móvil, tablet y escritorio.
 
 6\. Se priorizarán la semántica HTML, la accesibilidad y la claridad del código.
+
+
+
+\## 7. Aplicación de las referencias al diseño de Atrio
+
+
+
+Las referencias seleccionadas aportan criterios diferentes que se adaptarán a la identidad propia de Atrio Sistemas:
+
+
+
+\- \*\*Skedda:\*\* tomaremos como referencia la claridad de las tarjetas y la presentación directa de las funcionalidades.
+
+\- \*\*Robin:\*\* nos fijaremos en la navegación intuitiva y en la facilidad para comprender dónde encontrar cada apartado.
+
+\- \*\*OfficeRnD:\*\* estudiaremos la organización comercial de los servicios y la coherencia visual entre sus secciones.
+
+
+
+Estas ideas se combinarán en una propuesta original, adaptada al sistema Atrio Reservas y al objetivo académico de la actividad. No se copiarán estructuras, textos ni recursos gráficos de las webs consultadas.
 
