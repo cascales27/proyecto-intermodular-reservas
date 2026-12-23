@@ -1,16 +1,17 @@
-\# Reflexión sobre el uso de inteligencia artificial
+# Reflexión sobre el uso de inteligencia artificial
 
 
 
-\*\*Proyecto:\*\* Atrio Sistemas – Landing Page UP06  
-
-\*\*Camino:\*\* B – Desarrollo asistido por IA  
-
-\*\*Fecha de inicio:\*\* 14 de diciembre de 2026
+**Proyecto:** Atrio Sistemas – Landing Page UP06
 
 
+**Camino:** B – Desarrollo asistido por IA
 
-\## 1. Objetivo del uso de IA
+**Fecha de inicio:** 14 de diciembre de 2026
+
+
+
+## 1. Objetivo del uso de IA
 
 
 
@@ -26,153 +27,153 @@ El alumno participa en las decisiones, revisa las propuestas, comprende los camb
 
 
 
-\## 2. Registro de intervenciones
+## 2. Registro de intervenciones
 
 
 
-\### Intervención 1. Análisis inicial del proyecto
+### Intervención 1. Análisis inicial del proyecto
 
 
 
-\- \*\*Herramienta:\*\* ChatGPT.
+- **Herramienta:** ChatGPT.
 
-\- \*\*Objetivo:\*\* revisar la estructura del repositorio existente antes de comenzar la landing page.
+- **Objetivo:** revisar la estructura del repositorio existente antes de comenzar la landing page.
 
-\- \*\*Contexto:\*\* el proyecto ya contenía documentación y diagramas del sistema de reservas.
+- **Contexto:** el proyecto ya contenía documentación y diagramas del sistema de reservas.
 
-\- \*\*Decisión:\*\* se mantuvo el repositorio existente y se decidió trabajar exclusivamente dentro de `src/landing\_page/`.
+- **Decisión:** se mantuvo el repositorio existente y se decidió trabajar exclusivamente dentro de `src/landing_page/`.
 
-\- \*\*Justificación:\*\* evitar duplicidades y proteger el trabajo realizado anteriormente.
+- **Justificación:** evitar duplicidades y proteger el trabajo realizado anteriormente.
 
 
 
-\### Intervención 2. Búsqueda y elección del nombre corporativo
+### Intervención 2. Búsqueda y elección del nombre corporativo
 
 
 
-\- \*\*Herramienta:\*\* ChatGPT.
+- **Herramienta:** ChatGPT.
 
-\- \*\*Objetivo:\*\* encontrar un nombre para la empresa tecnológica ficticia.
+- **Objetivo:** encontrar un nombre para la empresa tecnológica ficticia.
 
-\- \*\*Contexto:\*\* se buscaba una identidad que representara una empresa especializada en soluciones digitales para espacios y reservas.
+- **Contexto:** se buscaba una identidad que representara una empresa especializada en soluciones digitales para espacios y reservas.
 
-\- \*\*Propuesta inicial:\*\* Nexora.
+- **Propuesta inicial:** Nexora.
 
-\- \*\*Decisión:\*\* se mantuvo la búsqueda de alternativas antes de cerrar la identidad.
+- **Decisión:** se mantuvo la búsqueda de alternativas antes de cerrar la identidad.
 
-\- \*\*Justificación:\*\* se quiso contrastar si el nombre transmitía adecuadamente la especialización y personalidad de la empresa.
+- **Justificación:** se quiso contrastar si el nombre transmitía adecuadamente la especialización y personalidad de la empresa.
 
 
 
-\### Intervención 3. Contraste de identidad con otra IA
+### Intervención 3. Contraste de identidad con otra IA
 
 
 
-\- \*\*Herramienta:\*\* Gemini Pro.
+- **Herramienta:** Gemini Pro.
 
-\- \*\*Objetivo:\*\* evaluar la propuesta inicial y aportar alternativas.
+- **Objetivo:** evaluar la propuesta inicial y aportar alternativas.
 
-\- \*\*Contexto:\*\* se solicitó una revisión independiente del nombre Nexora.
+- **Contexto:** se solicitó una revisión independiente del nombre Nexora.
 
-\- \*\*Propuestas alternativas:\*\* Atrio Sistemas y Cota Digital.
+- **Propuestas alternativas:** Atrio Sistemas y Cota Digital.
 
-\- \*\*Decisión:\*\* se eligió Atrio Sistemas.
+- **Decisión:** se eligió Atrio Sistemas.
 
-\- \*\*Justificación:\*\* Nexora se consideró demasiado genérico y Atrio Sistemas encajaba mejor con la identidad profesional y especializada que queríamos transmitir.
+- **Justificación:** Nexora se consideró demasiado genérico y Atrio Sistemas encajaba mejor con la identidad profesional y especializada que queríamos transmitir.
 
 
 
-\### Intervención 4. Definición de la dirección visual
+### Intervención 4. Definición de la dirección visual
 
 
 
-\- \*\*Herramienta:\*\* ChatGPT.
+- **Herramienta:** ChatGPT.
 
-\- \*\*Objetivo:\*\* establecer una línea visual para la web.
+- **Objetivo:** establecer una línea visual para la web.
 
-\- \*\*Contexto:\*\* se buscaba una imagen profesional, clara y propia de un producto SaaS.
+- **Contexto:** se buscaba una imagen profesional, clara y propia de un producto SaaS.
 
-\- \*\*Decisión:\*\* se propuso una paleta inicial azul profundo, verde técnico y fondos claros.
+- **Decisión:** se propuso una paleta inicial azul profundo, verde técnico y fondos claros.
 
-\- \*\*Justificación:\*\* transmite una imagen tecnológica y facilita establecer una jerarquía visual. Los contrastes deberán comprobarse antes de su aplicación definitiva.
+- **Justificación:** transmite una imagen tecnológica y facilita establecer una jerarquía visual. Los contrastes deberán comprobarse antes de su aplicación definitiva.
 
 
 
-\### Intervención 5. Selección de referencias profesionales
+### Intervención 5. Selección de referencias profesionales
 
 
 
-\- \*\*Herramienta:\*\* ChatGPT.
+- **Herramienta:** ChatGPT.
 
-\- \*\*Objetivo:\*\* localizar referencias de páginas comerciales relacionadas con la gestión de espacios y reservas.
+- **Objetivo:** localizar referencias de páginas comerciales relacionadas con la gestión de espacios y reservas.
 
-\- \*\*Contexto:\*\* era necesario estudiar diseños profesionales sin copiarlos.
+- **Contexto:** era necesario estudiar diseños profesionales sin copiarlos.
 
-\- \*\*Decisión:\*\* se seleccionaron Skedda, Robin y OfficeRnD.
+- **Decisión:** se seleccionaron Skedda, Robin y OfficeRnD.
 
-\- \*\*Justificación:\*\* ofrecen ejemplos útiles de navegación, presentación de funcionalidades y organización comercial.
+- **Justificación:** ofrecen ejemplos útiles de navegación, presentación de funcionalidades y organización comercial.
 
 
 
-\### Intervención 6. Revisión de la planificación
+### Intervención 6. Revisión de la planificación
 
 
 
-\- \*\*Herramienta:\*\* Gemini Pro.
+- **Herramienta:** Gemini Pro.
 
-\- \*\*Objetivo:\*\* revisar la organización documental y los requisitos de Camino B.
+- **Objetivo:** revisar la organización documental y los requisitos de Camino B.
 
-\- \*\*Contexto:\*\* se necesitaba evitar modificaciones en la documentación histórica del repositorio.
+- **Contexto:** se necesitaba evitar modificaciones en la documentación histórica del repositorio.
 
-\- \*\*Decisión:\*\* crear un README específico en `src/landing\_page/`, comenzando con la identificación `Camino: B`.
+- **Decisión:** crear un README específico en `src/landing_page/`, comenzando con la identificación `Camino: B`.
 
-\- \*\*Justificación:\*\* mantener aislada la documentación de la landing page y respetar la estructura existente.
+- **Justificación:** mantener aislada la documentación de la landing page y respetar la estructura existente.
 
 
 
-\### Intervención 7. Desarrollo de la portada y navegación responsive
+### Intervención 7. Desarrollo de la portada y navegación responsive
 
 
 
-\- \*\*Herramienta:\*\* ChatGPT.
+- **Herramienta:** ChatGPT.
 
-\- \*\*Objetivo:\*\* desarrollar la estructura principal de la landing page y adaptar la navegación a dispositivos móviles.
+- **Objetivo:** desarrollar la estructura principal de la landing page y adaptar la navegación a dispositivos móviles.
 
-\- \*\*Contexto:\*\* se necesitaba una portada corporativa con presentación del servicio, características principales y llamadas a la acción.
+- **Contexto:** se necesitaba una portada corporativa con presentación del servicio, características principales y llamadas a la acción.
 
-\- \*\*Propuesta:\*\* utilizar HTML semántico, CSS y JavaScript para implementar un menú hamburguesa.
+- **Propuesta:** utilizar HTML semántico, CSS y JavaScript para implementar un menú hamburguesa.
 
-\- \*\*Decisión:\*\* se incorporó una navegación horizontal para escritorio y un menú desplegable para pantallas pequeñas.
+- **Decisión:** se incorporó una navegación horizontal para escritorio y un menú desplegable para pantallas pequeñas.
 
-\- \*\*Justificación:\*\* mejorar la experiencia de navegación y evitar que los enlaces desaparezcan o se amontonen en dispositivos móviles.
+- **Justificación:** mejorar la experiencia de navegación y evitar que los enlaces desaparezcan o se amontonen en dispositivos móviles.
 
-\- \*\*Comprobación:\*\* se probaron las vistas de 360 y 1280 píxeles, verificando la apertura, cierre y comportamiento del menú al cambiar el tamaño de pantalla.
+- **Comprobación:** se probaron las vistas de 360 y 1280 píxeles, verificando la apertura, cierre y comportamiento del menú al cambiar el tamaño de pantalla.
 
-\- \*\*Commit relacionado:\*\* `91cb2e8`.
+- **Commit relacionado:** `91cb2e8`.
 
 
 
-\### Intervención 8. Configuración y publicación mediante GitHub Pages
+### Intervención 8. Configuración y publicación mediante GitHub Pages
 
 
 
-\- \*\*Herramienta:\*\* ChatGPT.
+- **Herramienta:** ChatGPT.
 
-\- \*\*Objetivo:\*\* publicar la landing page en Internet para comprobar su funcionamiento fuera del entorno local.
+- **Objetivo:** publicar la landing page en Internet para comprobar su funcionamiento fuera del entorno local.
 
-\- \*\*Contexto:\*\* el proyecto se encontraba dentro de `src/landing\_page/` y el repositorio ya estaba alojado en GitHub.
+- **Contexto:** el proyecto se encontraba dentro de `src/landing_page/` y el repositorio ya estaba alojado en GitHub.
 
-\- \*\*Propuesta:\*\* utilizar GitHub Pages con un flujo de trabajo de GitHub Actions.
+- **Propuesta:** utilizar GitHub Pages con un flujo de trabajo de GitHub Actions.
 
-\- \*\*Decisión:\*\* seleccionar la publicación mediante GitHub Actions y adaptar el archivo `.github/workflows/static.yml` para utilizar exclusivamente la carpeta `src/landing\_page/`.
+- **Decisión:** seleccionar la publicación mediante GitHub Actions y adaptar el archivo `.github/workflows/static.yml` para utilizar exclusivamente la carpeta `src/landing_page/`.
 
-\- \*\*Justificación:\*\* mantener la estructura original del repositorio y evitar publicar documentación y otros archivos ajenos a la landing page.
+- **Justificación:** mantener la estructura original del repositorio y evitar publicar documentación y otros archivos ajenos a la landing page.
 
-\- \*\*Comprobación:\*\* el flujo de GitHub Actions finalizó correctamente. Se verificó la carga de la web publicada, la navegación entre las cuatro páginas y el envío del formulario al backend de pruebas.
+- **Comprobación:** el flujo de GitHub Actions finalizó correctamente. Se verificó la carga de la web publicada, la navegación entre las cuatro páginas y el envío del formulario al backend de pruebas.
 
-\- \*\*Resultado:\*\* publicación accesible mediante HTTPS en `https://cascales27.github.io/proyecto-intermodular-reservas/`.
+- **Resultado:** publicación accesible mediante HTTPS en `https://cascales27.github.io/proyecto-intermodular-reservas/`.
 
-\- **Commits relacionados:** `36cb8f6` (configuración de GitHub Pages) y `2cb6d8e` (documentación de la intervención).
+- **Commits relacionados:** `36cb8f6` (configuración de GitHub Pages) y `2cb6d8e` (documentación de la intervención).
 
 
 ### Intervención 9. Corrección de accesibilidad y semántica HTML en la página de cronología
@@ -236,7 +237,7 @@ El alumno participa en las decisiones, revisa las propuestas, comprende los camb
 - **Problema detectado:** Lighthouse identificó imágenes sin dimensiones explícitas. En la portada se registró un CLS de 0,018, asociado al espacio no reservado para el logotipo.
 - **Decisión:** declarar las dimensiones intrínsecas del logotipo SVG (`width="204"` y `height="64"`) en las cuatro páginas HTML.
 - **Implementación:** se actualizaron `index.html`, `proyecto-reservas.html`, `cronologia.html` y `contacto.html`.
-- **Resultado esperado:** reservar el espacio del logotipo antes de su carga y reducir posibles desplazamientos del contenido (CLS).
+- **Resultado:** se declararon las dimensiones intrínsecas del logotipo para reservar su espacio antes de la carga y reducir el riesgo de desplazamientos del contenido (CLS).
 - **Verificación:** las cuatro etiquetas se comprobaron mediante PowerShell y `git diff --check` no detectó errores.
 
 
@@ -257,6 +258,7 @@ El alumno participa en las decisiones, revisa las propuestas, comprende los camb
 - **Contexto:** la portada ya incluía la presentación principal, las características del producto y una llamada a la acción, pero necesitaba incorporar al menos tres secciones adicionales de las propuestas en el enunciado, además del hero y los servicios.
 - **Propuesta:** añadir una comparativa entre la gestión manual de recursos y la organización mediante Atrio Reservas, junto con un apartado de preguntas frecuentes.
 - **Decisión:** se aceptó la propuesta y se incorporaron ambas secciones antes de la llamada a la acción final.
+- **Propuesta rechazada:** se descartó incorporar una sección de prueba social sin cifras verificables ni clientes reales, para evitar contenido que pudiera transmitir una credibilidad no demostrada.
 - **Criterio de contenido:** se utilizaron las funcionalidades descritas en la página del producto, evitando inventar estadísticas, clientes, integraciones o prestaciones no documentadas.
 - **Implementación HTML:** la comparativa se estructuró mediante elementos `section` y `article`. Las cinco preguntas frecuentes utilizan los elementos nativos `details` y `summary`, por lo que su funcionamiento no depende de JavaScript.
 - **Implementación CSS:** se reutilizaron las variables de color, tipografía, espaciado y bordes del sistema de diseño. La comparativa utiliza CSS Grid en escritorio y una única columna en dispositivos móviles. Se añadieron estados de foco visibles para las preguntas desplegables.
@@ -277,7 +279,7 @@ El alumno participa en las decisiones, revisa las propuestas, comprende los camb
 - **Resultado:** las cinco páginas disponen de un pie de página común y la web incorpora una página específica de Aviso Legal. La nueva página y los cambios quedan preparados para su publicación.
 - **Archivos modificados:** `aviso-legal.html`, `index.html`, `proyecto-reservas.html`, `cronologia.html` y `contacto.html`.
 
-\## 3. Reflexión personal
+## 3. Reflexión personal
 
 
 
@@ -292,24 +294,25 @@ La IA ha permitido agilizar determinadas tareas y explorar alternativas, pero ha
 Este registro recoge las principales intervenciones realizadas durante el desarrollo y la validación de la landing page. Las decisiones y los cambios se documentan mediante evidencias y commits para mantener la trazabilidad del trabajo.
 
 
-\## 4. Evidencias y trazabilidad
+## 4. Evidencias y trazabilidad
 
+Los cambios se relacionan con los commits correspondientes del repositorio Git, permitiendo seguir la evolución del proyecto y consultar las modificaciones realizadas.
 
+- **Commit [`6a31806`](https://github.com/cascales27/proyecto-intermodular-reservas/commit/6a31806):** documentación inicial de la identidad, referencias y proceso.
+- **Commit [`91cb2e8`](https://github.com/cascales27/proyecto-intermodular-reservas/commit/91cb2e8):** desarrollo de la portada responsive y menú hamburguesa.
+- **Commit [`842d0cb`](https://github.com/cascales27/proyecto-intermodular-reservas/commit/842d0cb):** recuperación y actualización de la reflexión sobre el uso de IA.
+- **Commit [`cd0f81c`](https://github.com/cascales27/proyecto-intermodular-reservas/commit/cd0f81c):** desarrollo de las páginas de producto, proceso y contacto.
+- **Commit [`b298ef7`](https://github.com/cascales27/proyecto-intermodular-reservas/commit/b298ef7):** consolidación de estilos responsive y organización del CSS.
+- **Commit [`36cb8f6`](https://github.com/cascales27/proyecto-intermodular-reservas/commit/36cb8f6):** configuración del despliegue mediante GitHub Pages.
+- **Commit [`2cb6d8e`](https://github.com/cascales27/proyecto-intermodular-reservas/commit/2cb6d8e):** documentación de la intervención de publicación.
+- **Commit [`5b67184`](https://github.com/cascales27/proyecto-intermodular-reservas/commit/5b67184):** actualización de la trazabilidad de GitHub Pages.
+- **Commit [`b304e5d`](https://github.com/cascales27/proyecto-intermodular-reservas/commit/b304e5d):** mejora de accesibilidad y validación semántica de la página de cronología.
+- **Commit [`2e93d3a`](https://github.com/cascales27/proyecto-intermodular-reservas/commit/2e93d3a):** corrección semántica y validación HTML de la página de contacto.
+- **Commit [`0301902`](https://github.com/cascales27/proyecto-intermodular-reservas/commit/0301902):** modernización de la ocultación visual accesible y validación CSS mediante W3C.
+- **Commit [`c2f4594`](https://github.com/cascales27/proyecto-intermodular-reservas/commit/c2f4594):** documentación de las validaciones HTML y CSS.
+- **Commit [`6de19a0`](https://github.com/cascales27/proyecto-intermodular-reservas/commit/6de19a0):** incorporación del logotipo corporativo, favicon y adaptación visual de las cuatro páginas.
+- **Commit [`f1fa033`](https://github.com/cascales27/proyecto-intermodular-reservas/commit/f1fa033):** documentación de la identidad visual y auditoría de rendimiento mediante Lighthouse.
+- **Commit [`ab48fa3`](https://github.com/cascales27/proyecto-intermodular-reservas/commit/ab48fa3):** incorporación de dimensiones al logotipo para reservar su espacio y reducir el riesgo de desplazamientos del contenido.
+- **Commit `f6c0763` (local, pendiente de publicación):** ampliación del contenido corporativo, incorporación del aviso legal y actualización de la documentación del proyecto.
 
-Los cambios se relacionan con los commits correspondientes del repositorio GitHub, permitiendo seguir la evolución del proyecto.
-
-- **Commit `6a31806`:** documentación inicial de la identidad, referencias y proceso.
-- **Commit `91cb2e8`:** desarrollo de la portada responsive y menú hamburguesa.
-- **Commit `842d0cb`:** recuperación y actualización de la reflexión sobre el uso de IA.
-- **Commit `cd0f81c`:** desarrollo de las páginas de producto, proceso y contacto.
-- **Commit `b298ef7`:** consolidación de estilos responsive y organización del CSS.
-- **Commit `36cb8f6`:** configuración del despliegue mediante GitHub Pages.
-- **Commit `2cb6d8e`:** documentación de la intervención de publicación.
-- **Commit `5b67184`:** actualización de la trazabilidad de GitHub Pages.
-- **Commit `b304e5d`:** mejora de accesibilidad y validación semántica de la página de cronología.
-- **Commit `2e93d3a`:** corrección semántica y validación HTML de la página de contacto.
-- **Commit `0301902`:** modernización de la ocultación visual accesible y validación CSS mediante W3C.
-- **Commit `6de19a0`:** incorporación del logotipo corporativo, favicon y adaptación visual de las cuatro páginas.
-
-Se incorporarán nuevas evidencias y referencias a los commits a medida que avance el proyecto.
-
+Las modificaciones realizadas posteriormente se incorporarán a esta relación cuando se agrupen en un nuevo commit. No se asignan referencias de Git a jornadas de trabajo que no generaron commits independientes.

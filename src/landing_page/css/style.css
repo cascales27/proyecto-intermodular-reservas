@@ -6,11 +6,14 @@
     --color-fondo: #F4F7F8;
     --color-fondo-alternativo: #E8EEF2;
     --color-texto: #263746;
-    --color-blanco: #FFFFFF;
+    --color-blanco: #FFF;
     --color-borde: #E0E5E9;
+    --color-borde-campo: #768692;
+    --color-acento-claro: #D5E9E5;
+    --color-error: #B42318;
 
     /* Tipografía */
-    --fuente-principal: "Inter", Arial, Helvetica, sans-serif;
+    --fuente-principal: "Inter", arial, helvetica, sans-serif;
     --texto-base: 1rem;
     --texto-pequeno: 0.875rem;
     --titulo-grande: 2.5rem;
@@ -171,6 +174,7 @@ main {
     display: flex;
     flex-direction: column;
     align-items: center;
+    justify-content: center;
     text-align: center;
     padding-top: var(--espacio-medio);
     padding-bottom: var(--espacio-medio);
@@ -459,7 +463,7 @@ main {
     margin-bottom: var(--espacio-medio);
 }
 
-.fase h2 {
+.fase h3 {
     color: var(--color-primario);
     margin-top: 0;
     margin-bottom: var(--espacio-medio);
@@ -484,7 +488,7 @@ main {
     overflow-x: auto;
     background-color: var(--color-blanco);
     border-radius: var(--radio-borde);
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    box-shadow: 0 2px 8px rgb(0 0 0 / 8%);
 }
 
 .tabla-fases table {
@@ -570,7 +574,7 @@ main {
 .formulario-contacto textarea {
     width: 100%;
     padding: 0.75rem;
-    border: 1px solid var(--color-borde);
+    border: 1px solid var(--color-borde-campo);
     border-radius: var(--radio-borde);
     font-family: var(--fuente-principal);
     font-size: 1rem;
@@ -579,19 +583,29 @@ main {
     margin-bottom: var(--espacio-pequeno);
 }
 
-/* Estados de interacción y accesibilidad del formulario */
+/* Campos válidos después de la interacción */
+.formulario-contacto input:user-valid:not([type="checkbox"]),
+.formulario-contacto select:user-valid,
+.formulario-contacto textarea:user-valid {
+    border-color: var(--color-secundario);
+}
+
+/* Campos no válidos después de la interacción */
+.formulario-contacto input:user-invalid:not([type="checkbox"]),
+.formulario-contacto select:user-invalid,
+.formulario-contacto textarea:user-invalid {
+    border-color: var(--color-error);
+}
+
+/* Estados de foco y accesibilidad del formulario */
+.formulario-contacto input:focus,
+.formulario-contacto select:focus,
+.formulario-contacto textarea:focus,
 .formulario-contacto input:focus-visible,
 .formulario-contacto select:focus-visible,
 .formulario-contacto textarea:focus-visible {
     outline: 3px solid var(--color-secundario);
     outline-offset: 2px;
-    border-color: var(--color-secundario);
-}
-
-/* Campos válidos después de la interacción */
-.formulario-contacto input:user-valid:not([type="checkbox"]),
-.formulario-contacto select:user-valid,
-.formulario-contacto textarea:user-valid {
     border-color: var(--color-secundario);
 }
 
@@ -627,6 +641,39 @@ main {
 .formulario-contacto button:focus-visible {
     outline: 3px solid var(--color-primario);
     outline-offset: 3px;
+}
+
+/* Aviso legal */
+.contenido-legal {
+    max-width: 50rem;
+    padding-top: var(--espacio-grande);
+    padding-bottom: var(--espacio-grande);
+}
+
+.contenido-legal h1 {
+    color: var(--color-primario);
+    font-size: var(--titulo-grande);
+    margin-bottom: var(--espacio-grande);
+}
+
+.contenido-legal h2 {
+    color: var(--color-primario);
+    margin-top: var(--espacio-grande);
+    margin-bottom: var(--espacio-medio);
+}
+
+.contenido-legal a,
+.faq-lista a {
+    color: var(--color-secundario);
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+}
+
+.contenido-legal a:focus-visible,
+.faq-lista a:focus-visible {
+    outline: 3px solid var(--color-primario);
+    outline-offset: 3px;
+    border-radius: 2px;
 }
 
 /* Pie de página */
@@ -689,7 +736,7 @@ main {
 }
 
 .pie-pagina a:hover {
-    color: #D5E9E5;
+    color: var(--color-acento-claro);
 }
 
 .pie-pagina a:focus-visible {
@@ -701,19 +748,18 @@ main {
 .pie-contenido .copyright {
     flex-basis: 100%;
     padding-top: var(--espacio-medio);
-    border-top: 1px solid rgba(255, 255, 255, 0.35);
+    border-top: 1px solid rgb(255 255 255 / 35%);
 }
 
 
 /* Adaptación a dispositivos móviles */
-@media (max-width: 768px) {
-
+@media (width <= 768px) {
     /* Comparativa */
     .comparativa-lista {
         grid-template-columns: 1fr;
     }
 
-    /* Navegación */
+    /* Lista de características */
     .caracteristicas-lista {
         flex-direction: column;
     }
