@@ -223,15 +223,14 @@ El alumno participa en las decisiones, revisa las propuestas, comprende los camb
 
 ### Intervención 13. Auditoría final de rendimiento, accesibilidad y calidad con Lighthouse
 
-- **Herramienta:** Google Lighthouse 13.5.0 integrado en las herramientas de desarrollo del navegador.
-- **Objetivo:** evaluar el rendimiento, la accesibilidad, las buenas prácticas y el posicionamiento SEO de las cuatro páginas publicadas.
-- **Contexto:** una vez completadas las correcciones HTML y CSS y publicada la identidad visual, se realizó una auditoría sobre la versión accesible mediante GitHub Pages.
+- **Herramienta:** Google Lighthouse 13.6.0 integrado en las herramientas de desarrollo del navegador.
+- **Objetivo:** evaluar el rendimiento, la accesibilidad, las buenas prácticas y el posicionamiento SEO de las cinco páginas publicadas.
+- **Contexto:** una vez completadas las correcciones HTML y CSS, la identidad visual y las mejoras de estabilidad de la navegación, se realizó una auditoría sobre la versión publicada mediante GitHub Pages.
 - **Procedimiento:** se ejecutaron auditorías en modo navegación y dispositivo móvil, con emulación Moto G Power y limitación de red Slow 4G. Se analizaron las categorías Performance, Accessibility, Best Practices y SEO.
-- **Resultado:** las cuatro páginas obtuvieron una puntuación de 100 sobre 100 en las cuatro categorías.
-- **Métricas observadas:** First Contentful Paint y Largest Contentful Paint entre 0,9 y 1 segundo; Total Blocking Time entre 0 y 10 ms; y Cumulative Layout Shift de 0.
-- **Comprobación:** se realizaron las auditorías de `index.html`, `proyecto-reservas.html`, `cronologia.html` y `contacto.html`. Se guardaron las cuatro capturas de resultados en `proceso/validacion/`.
-- **Observaciones:** Lighthouse también mostró algunas oportunidades de mejora en los diagnósticos, como declarar dimensiones explícitas en determinadas imágenes y revisar tareas largas del hilo principal. Estas observaciones no impidieron obtener las puntuaciones indicadas.
-
+- **Resultado:** las cinco páginas obtuvieron una puntuación de **99 en Performance y 100 en Accessibility, Best Practices y SEO**.
+- **Métricas observadas:** FCP y LCP de 1,8 segundos en la portada y 1,6 segundos en las otras cuatro páginas. TBT de 0 ms en todas ellas. El CLS fue de 0,008 en `index.html`, 0,001 en `proyecto-reservas.html` y `cronologia.html`, y 0 en `contacto.html` y `aviso-legal.html`, según los valores mostrados por Lighthouse.
+- **Comprobación:** se auditaron `index.html`, `proyecto-reservas.html`, `cronologia.html`, `contacto.html` y `aviso-legal.html`. Se guardaron los cinco informes HTML y sus correspondientes capturas en `proceso/validacion/`.
+- **Resultado final:** las cinco páginas presentan puntuaciones homogéneas y métricas de estabilidad visual muy bajas, con una mejora especialmente significativa en la portada tras corregir el desplazamiento del menú móvil.
 ### Intervención 14. Optimización de la estabilidad visual mediante dimensiones de imagen
 
 - **Problema detectado:** Lighthouse identificó imágenes sin dimensiones explícitas. En la portada se registró un CLS de 0,018, asociado al espacio no reservado para el logotipo.
@@ -279,6 +278,40 @@ El alumno participa en las decisiones, revisa las propuestas, comprende los camb
 - **Resultado:** las cinco páginas disponen de un pie de página común y la web incorpora una página específica de Aviso Legal. La nueva página y los cambios quedan preparados para su publicación.
 - **Archivos modificados:** `aviso-legal.html`, `index.html`, `proyecto-reservas.html`, `cronologia.html` y `contacto.html`.
 
+### Intervención 18. Corrección del desplazamiento visual del menú móvil
+
+- **Herramienta:** ChatGPT y Google Lighthouse.
+- **Objetivo:** evitar el desplazamiento del contenido durante la carga inicial de las páginas en dispositivos móviles.
+- **Contexto:** las auditorías detectaron un CLS elevado en la portada, asociado al cambio de disposición de la navegación móvil durante la inicialización de JavaScript.
+- **Propuesta:** activar la clase CSS `js-activa` antes de cargar la hoja de estilos, evitando que el navegador muestre inicialmente una disposición distinta a la definitiva del menú.
+- **Decisión:** se incorporó un pequeño script en el encabezado de las cinco páginas, antes de la referencia a `style.css`, manteniendo el funcionamiento progresivo de la navegación.
+- **Implementación:** se aplicó la solución inicialmente en la portada y posteriormente se extendió a `proyecto-reservas.html`, `cronologia.html`, `contacto.html` y `aviso-legal.html`.
+- **Comprobación:** se repitieron las auditorías Lighthouse en las cinco páginas. En la portada, el CLS pasó de 0,221 a 0,008, lo que supone una reducción aproximada del 96,4 %. Las otras cuatro páginas registraron valores entre 0 y 0,001.
+- **Resultado:** se redujo considerablemente el desplazamiento visual durante la carga y se mantuvo el comportamiento responsive de la navegación.
+- **Commits relacionados:** `74dbfae` y `4390c78`.
+
+### Intervención 19. Corrección y mejora del flujo de despliegue de GitHub Pages
+
+- **Herramienta:** ChatGPT y GitHub Actions.
+- **Objetivo:** garantizar un proceso de publicación fiable de la landing page mediante GitHub Pages.
+- **Contexto:** durante una ejecución del flujo de trabajo se produjo un fallo en el paso de despliegue, que informó de que no encontraba artefactos disponibles, aunque el paso anterior de subida había finalizado correctamente.
+- **Propuesta:** separar la compilación y preparación del artefacto de la fase de despliegue, estableciendo una dependencia explícita entre ambos trabajos.
+- **Decisión:** se reorganizó `.github/workflows/static.yml` en dos trabajos independientes, `build` y `deploy`, configurando `needs: build` para que el despliegue se ejecute después de completar la preparación del contenido.
+- **Justificación:** mejorar la organización y secuencia del flujo CI/CD, evitando que el despliegue se inicie antes de que finalice el trabajo de compilación y subida del artefacto.
+- **Comprobación:** tras publicar la modificación, las ejecuciones posteriores de GitHub Actions finalizaron correctamente. Se verificaron los despliegues correspondientes a las ejecuciones #14, #15 y #16.
+- **Resultado:** el flujo de publicación quedó operativo y las actualizaciones de la landing page se desplegaron correctamente en GitHub Pages.
+- **Commit relacionado:** `39ca3b0`.
+
+### Intervención 20. Incidencia externa en los validadores W3C
+
+- **Herramienta:** Nu HTML Checker (W3C) y W3C CSS Validation Service.
+- **Objetivo:** repetir las validaciones HTML y CSS de la landing page antes de finalizar la entrega.
+- **Contexto:** el 23/12/2026 se intentó acceder nuevamente a los validadores oficiales del W3C. Los servicios continuaban mostrando avisos de indisponibilidad relacionados con una incidencia de seguridad externa.
+- **Decisión:** no se consideró apropiado interpretar la falta de respuesta de los validadores como un error del proyecto. Se mantuvieron los resultados de las validaciones anteriores y las comprobaciones locales realizadas.
+- **Evidencia:** se guardó una captura del aviso de indisponibilidad del validador HTML, con la dirección web y la fecha visibles, en `proceso/validacion/w3c-html-validator-no-disponible-2026-12-23.png`.
+- **Validación alternativa:** ante la indisponibilidad de los servicios W3C, se ejecutó `html-validate` versión 7.18.1 sobre las cinco páginas HTML. El proceso finalizó con código de salida 0, sin errores. El resultado se documentó en `proceso/validacion/validacion-html-local-2026-12-23.txt`.
+- **Resultado:** quedó documentado el intento de repetición de la validación y la imposibilidad de completarlo por causas ajenas al proyecto.
+
 ## 3. Reflexión personal
 
 
@@ -313,6 +346,10 @@ Los cambios se relacionan con los commits correspondientes del repositorio Git, 
 - **Commit [`6de19a0`](https://github.com/cascales27/proyecto-intermodular-reservas/commit/6de19a0):** incorporación del logotipo corporativo, favicon y adaptación visual de las cuatro páginas.
 - **Commit [`f1fa033`](https://github.com/cascales27/proyecto-intermodular-reservas/commit/f1fa033):** documentación de la identidad visual y auditoría de rendimiento mediante Lighthouse.
 - **Commit [`ab48fa3`](https://github.com/cascales27/proyecto-intermodular-reservas/commit/ab48fa3):** incorporación de dimensiones al logotipo para reservar su espacio y reducir el riesgo de desplazamientos del contenido.
-- **Commit `f6c0763` (local, pendiente de publicación):** ampliación del contenido corporativo, incorporación del aviso legal y actualización de la documentación del proyecto.
-
+- **Commit [`f6c0763`](https://github.com/cascales27/proyecto-intermodular-reservas/commit/f6c0763):** incorporación del contenido corporativo y del Aviso Legal.
+- **Commit [`d7116be`](https://github.com/cascales27/proyecto-intermodular-reservas/commit/d7116be):** revisión de contenido y estilos de la landing page.
+- **Commit [`74dbfae`](https://github.com/cascales27/proyecto-intermodular-reservas/commit/74dbfae):** primera corrección del desplazamiento del menú móvil durante la carga.
+- **Commit [`39ca3b0`](https://github.com/cascales27/proyecto-intermodular-reservas/commit/39ca3b0):** separación de los trabajos de compilación y despliegue en GitHub Actions.
+- **Commit [`4390c78`](https://github.com/cascales27/proyecto-intermodular-reservas/commit/4390c78):** extensión de la corrección del CLS del menú móvil a las cinco páginas y primeras evidencias posteriores al cambio.
+- **Commit [`c507cbe`](https://github.com/cascales27/proyecto-intermodular-reservas/commit/c507cbe):** incorporación de los informes y capturas de las auditorías Lighthouse de las cuatro páginas restantes.
 Las modificaciones realizadas posteriormente se incorporarán a esta relación cuando se agrupen en un nuevo commit. No se asignan referencias de Git a jornadas de trabajo que no generaron commits independientes.

@@ -1,0 +1,17 @@
+INFORME DE VALIDACION HTML LOCAL
+Fecha: 23/12/2026
+Herramienta: html-validate
+Version: html-validate-7.18.1
+
+Archivos comprobados:
+- index.html
+- proyecto-reservas.html
+- cronologia.html
+- contacto.html
+- aviso-legal.html
+
+Comando: npx --yes --package=html-validate@7 html-validate
+
+RESULTADO
+Codigo de salida: 0
+Salida de la herramienta:
