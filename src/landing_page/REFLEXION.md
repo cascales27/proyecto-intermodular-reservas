@@ -304,13 +304,15 @@ El alumno participa en las decisiones, revisa las propuestas, comprende los camb
 
 ### Intervención 20. Incidencia externa en los validadores W3C
 
-- **Herramienta:** Nu HTML Checker (W3C) y W3C CSS Validation Service.
+- **Herramienta:** Nu HTML Checker (W3C), W3C CSS Validation Service y `html-validate`.
 - **Objetivo:** repetir las validaciones HTML y CSS de la landing page antes de finalizar la entrega.
-- **Contexto:** el 23/12/2026 se intentó acceder nuevamente a los validadores oficiales del W3C. Los servicios continuaban mostrando avisos de indisponibilidad relacionados con una incidencia de seguridad externa.
-- **Decisión:** no se consideró apropiado interpretar la falta de respuesta de los validadores como un error del proyecto. Se mantuvieron los resultados de las validaciones anteriores y las comprobaciones locales realizadas.
-- **Evidencia:** se guardó una captura del aviso de indisponibilidad del validador HTML, con la dirección web y la fecha visibles, en `proceso/validacion/w3c-html-validator-no-disponible-2026-12-23.png`.
-- **Validación alternativa:** ante la indisponibilidad de los servicios W3C, se ejecutó `html-validate` versión 7.18.1 sobre las cinco páginas HTML. El proceso finalizó con código de salida 0, sin errores. El resultado se documentó en `proceso/validacion/validacion-html-local-2026-12-23.txt`.
-- **Resultado:** quedó documentado el intento de repetición de la validación y la imposibilidad de completarlo por causas ajenas al proyecto.
+- **Contexto:** los días 23 y 24/12/2026 se intentó acceder nuevamente a los validadores oficiales del W3C. Ambos servicios continuaban suspendidos por una incidencia de seguridad en la infraestructura del organismo.
+- **Decisión:** no se interpretó la indisponibilidad de los servicios como un error del proyecto. Se conservaron los resultados de las validaciones anteriores y se realizaron comprobaciones locales alternativas.
+- **Evidencias:** se guardaron las capturas de los avisos oficiales de indisponibilidad:
+  - `proceso/validacion/w3c-html-validator-no-disponible-2026-12-23.png`.
+  - `proceso/validacion/validadorcsssuspendido24_12.png`.
+- **Validación alternativa:** se ejecutó `html-validate` versión 7.18.1 sobre las cinco páginas HTML. El proceso finalizó con código de salida 0, sin errores. El resultado se documentó en `proceso/validacion/validacion-html-local-2026-12-23.txt`.
+- **Resultado:** quedó documentada la imposibilidad de repetir las validaciones oficiales por causas externas, junto con la comprobación local satisfactoria del HTML.
 
 ## 3. Reflexión personal
 
@@ -352,4 +354,7 @@ Los cambios se relacionan con los commits correspondientes del repositorio Git, 
 - **Commit [`39ca3b0`](https://github.com/cascales27/proyecto-intermodular-reservas/commit/39ca3b0):** separación de los trabajos de compilación y despliegue en GitHub Actions.
 - **Commit [`4390c78`](https://github.com/cascales27/proyecto-intermodular-reservas/commit/4390c78):** extensión de la corrección del CLS del menú móvil a las cinco páginas y primeras evidencias posteriores al cambio.
 - **Commit [`c507cbe`](https://github.com/cascales27/proyecto-intermodular-reservas/commit/c507cbe):** incorporación de los informes y capturas de las auditorías Lighthouse de las cuatro páginas restantes.
-Las modificaciones realizadas posteriormente se incorporarán a esta relación cuando se agrupen en un nuevo commit. No se asignan referencias de Git a jornadas de trabajo que no generaron commits independientes.
+- **Commit [76a4c8f](https://github.com/cascales27/proyecto-intermodular-reservas/commit/76a4c8f):** actualización de la reflexión y documentación de las evidencias de validación HTML local y de la indisponibilidad del validador W3C.
+- **Commit [225fca1](https://github.com/cascales27/proyecto-intermodular-reservas/commit/225fca1):** actualización del README específico de la landing page y documentación del estado final del proyecto.
+
+La trazabilidad recoge las principales modificaciones del proyecto hasta el commit `225fca1`. Los cambios se han documentado mediante intervenciones y referencias a commits, manteniendo la relación entre las decisiones tomadas, su implementación y las comprobaciones realizadas.
