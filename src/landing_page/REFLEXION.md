@@ -314,6 +314,17 @@ El alumno participa en las decisiones, revisa las propuestas, comprende los camb
 - **Validación alternativa:** se ejecutó `html-validate` versión 7.18.1 sobre las cinco páginas HTML. El proceso finalizó con código de salida 0, sin errores. El resultado se documentó en `proceso/validacion/validacion-html-local-2026-12-23.txt`.
 - **Resultado:** quedó documentada la imposibilidad de repetir las validaciones oficiales por causas externas, junto con la comprobación local satisfactoria del HTML.
 
+### Intervención 21. Ampliación de referencias visuales para completar los requisitos del Camino B
+
+- **Herramienta:** ChatGPT.
+- **Fecha:** 29 de diciembre de 2026.
+- **Objetivo:** comprobar el cumplimiento del requisito de referencias visuales procedentes de galerías de diseño.
+- **Contexto:** durante la revisión final se detectó que las referencias iniciales (Skedda, Robin y OfficeRnD) eran webs sectoriales, pero no acreditaban la consulta de las galerías indicadas en la actividad.
+- **Actuación:** se consultó Landingfolio y se seleccionaron tres propuestas: Specify, Paperless y Frase.
+- **Evidencias:** se guardaron las capturas correspondientes en `proceso/referencias/` y se documentaron sus URL y criterios de interés en `proceso/decisiones-diseno.md`.
+- **Decisión:** conservar las referencias sectoriales originales y añadir las tres referencias de Landingfolio como documentación complementaria.
+- **Justificación:** completar la evidencia exigida por la actividad sin modificar el diseño ya desarrollado ni atribuir al proceso inicial decisiones tomadas durante la revisión final.
+
 ## 3. Reflexión personal
 
 

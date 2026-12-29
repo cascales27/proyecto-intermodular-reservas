@@ -198,3 +198,43 @@ Las referencias seleccionadas aportan criterios diferentes que se adaptarán a l
 
 Estas ideas se combinarán en una propuesta original, adaptada al sistema Atrio Reservas y al objetivo académico de la actividad. No se copiarán estructuras, textos ni recursos gráficos de las webs consultadas.
 
+## 8. Referencias complementarias de galerías de diseño
+
+**Fecha de consulta y selección:** 29 de diciembre de 2026.
+
+Para completar los requisitos documentales del Camino B, se han consultado referencias adicionales en la galería Landingfolio. Se han seleccionado tres propuestas por su utilidad como inspiración para la presentación comercial y la organización de contenidos de Atrio Sistemas.
+
+### Specify — Design Data Platform
+
+URL: https://www.landingfolio.com/inspiration/post/specify
+
+Aspectos de interés:
+- Presentación de un producto digital especializado.
+- Organización visual de funcionalidades.
+- Jerarquía de contenidos comerciales.
+
+Captura: `proceso/referencias/landingfolio-specify.png`.
+
+### Paperless — Document Automation
+
+URL: https://www.landingfolio.com/inspiration/post/paperless
+
+Aspectos de interés:
+- Estructura comercial de una solución digital.
+- Comunicación de beneficios.
+- Organización de la información del producto.
+
+Captura: `proceso/referencias/landingfolio-paperless.png`.
+
+### Frase — SEO Software
+
+URL: https://www.landingfolio.com/inspiration/post/frase
+
+Aspectos de interés:
+- Jerarquía visual de contenidos.
+- Presentación de características y ventajas.
+- Organización de la página de producto.
+
+Captura: `proceso/referencias/landingfolio-frase.png`.
+
+Estas referencias complementan las webs sectoriales estudiadas inicialmente. Su consulta se ha realizado en esta fase de revisión documental y no modifica las decisiones de diseño ni implica una reproducción directa de sus propuestas.
