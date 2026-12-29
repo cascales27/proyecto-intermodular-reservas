@@ -583,17 +583,15 @@ main {
     margin-bottom: var(--espacio-pequeno);
 }
 
-/* Campos válidos después de la interacción */
-.formulario-contacto input:user-valid:not([type="checkbox"]),
-.formulario-contacto select:user-valid,
-.formulario-contacto textarea:user-valid {
+.formulario-contacto select:valid:user-valid,
+.formulario-contacto input:valid:user-valid:not([type="checkbox"]),
+.formulario-contacto textarea:valid:user-valid {
     border-color: var(--color-secundario);
 }
 
-/* Campos no válidos después de la interacción */
-.formulario-contacto input:user-invalid:not([type="checkbox"]),
-.formulario-contacto select:user-invalid,
-.formulario-contacto textarea:user-invalid {
+.formulario-contacto select:invalid:user-invalid,
+.formulario-contacto input:invalid:user-invalid:not([type="checkbox"]),
+.formulario-contacto textarea:invalid:user-invalid {
     border-color: var(--color-error);
 }
 
