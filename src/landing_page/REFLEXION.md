@@ -367,5 +367,7 @@ Los cambios se relacionan con los commits correspondientes del repositorio Git, 
 - **Commit [`c507cbe`](https://github.com/cascales27/proyecto-intermodular-reservas/commit/c507cbe):** incorporación de los informes y capturas de las auditorías Lighthouse de las cuatro páginas restantes.
 - **Commit [76a4c8f](https://github.com/cascales27/proyecto-intermodular-reservas/commit/76a4c8f):** actualización de la reflexión y documentación de las evidencias de validación HTML local y de la indisponibilidad del validador W3C.
 - **Commit [225fca1](https://github.com/cascales27/proyecto-intermodular-reservas/commit/225fca1):** actualización del README específico de la landing page y documentación del estado final del proyecto.
+- **Commit [291b8fc](https://github.com/cascales27/proyecto-intermodular-reservas/commit/291b8fc):** ajuste de los estados visuales de validación del formulario de contacto.
+- **Commit [ed6e606](https://github.com/cascales27/proyecto-intermodular-reservas/commit/ed6e606):** incorporación de tres referencias de Landingfolio (Specify, Paperless y Frase) y documentación de sus criterios de selección y evidencias.
 
-La trazabilidad recoge las principales modificaciones del proyecto hasta el commit `225fca1`. Los cambios se han documentado mediante intervenciones y referencias a commits, manteniendo la relación entre las decisiones tomadas, su implementación y las comprobaciones realizadas.
+La trazabilidad recoge las principales modificaciones del proyecto hasta el commit `ed6e606`. Los cambios se han documentado mediante intervenciones y referencias a commits, manteniendo la relación entre las decisiones tomadas, su implementación y las comprobaciones realizadas.
