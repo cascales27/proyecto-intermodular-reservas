@@ -33,6 +33,8 @@ El proyecto incluye las cuatro páginas principales previstas y una página adic
 - CSS3.
 - Flexbox y CSS Grid.
 - Diseño responsive.
+- Variables CSS para el sistema de diseño.
+- Adaptación de animaciones y transiciones mediante `prefers-reduced-motion`.
 - JavaScript para la navegación móvil.
 - Logotipo y favicon en formato SVG, diseñados para la identidad visual de Atrio Sistemas.
 - Tipografía Inter.
