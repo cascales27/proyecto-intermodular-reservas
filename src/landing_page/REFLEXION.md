@@ -231,6 +231,8 @@ El alumno participa en las decisiones, revisa las propuestas, comprende los camb
 - **Métricas observadas:** FCP y LCP de 1,8 segundos en la portada y 1,6 segundos en las otras cuatro páginas. TBT de 0 ms en todas ellas. El CLS fue de 0,008 en `index.html`, 0,001 en `proyecto-reservas.html` y `cronologia.html`, y 0 en `contacto.html` y `aviso-legal.html`, según los valores mostrados por Lighthouse.
 - **Comprobación:** se auditaron `index.html`, `proyecto-reservas.html`, `cronologia.html`, `contacto.html` y `aviso-legal.html`. Se guardaron los cinco informes HTML y sus correspondientes capturas en `proceso/validacion/`.
 - **Resultado final:** las cinco páginas presentan puntuaciones homogéneas y métricas de estabilidad visual muy bajas, con una mejora especialmente significativa en la portada tras corregir el desplazamiento del menú móvil.
+- **Datos adicionales de la portada: el informe Lighthouse del 23 de diciembre de 2026 registra 7 peticiones y una transferencia total de 58.071 bytes (aproximadamente 57 KiB). No se conserva una medición inicial equivalente del peso y del número de peticiones, por lo que no es posible establecer una comparación antes/después para esos dos indicadores.
+
 ### Intervención 14. Optimización de la estabilidad visual mediante dimensiones de imagen
 
 - **Problema detectado:** Lighthouse identificó imágenes sin dimensiones explícitas. En la portada se registró un CLS de 0,018, asociado al espacio no reservado para el logotipo.
@@ -337,7 +339,9 @@ El desarrollo ha requerido revisar y comprobar las páginas en distintos tamaño
 
 La IA ha permitido agilizar determinadas tareas y explorar alternativas, pero ha sido necesario comprender el código, comprobar su funcionamiento y mantener la coherencia del proyecto. Se ha prestado especial atención a no incorporar funcionalidades, datos o prestaciones ficticias que no estuvieran justificadas por el alcance de Atrio Sistemas.
 
-Este registro recoge las principales intervenciones realizadas durante el desarrollo y la validación de la landing page. Las decisiones y los cambios se documentan mediante evidencias y commits para mantener la trazabilidad del trabajo.
+Esta experiencia también me ha permitido comprender que utilizar inteligencia artificial no consiste simplemente en obtener código o aceptar soluciones propuestas. Es necesario saber explicar lo que se necesita, formular preguntas concretas, revisar las respuestas y comprobar que los cambios funcionan. Durante el proyecto he aprendido a prestar más atención a aspectos que inicialmente podían pasar desapercibidos, como la estabilidad visual, la accesibilidad, la semántica HTML y el rendimiento en dispositivos móviles.
+
+Como valoración personal, considero que la IA ha sido una ayuda importante para avanzar y resolver dificultades, especialmente cuando no tenía claro cómo abordar un problema. Sin embargo, también he comprobado que puede proponer soluciones que no encajan con el proyecto o que necesitan correcciones. Por ello, me quedo con la idea de utilizarla como una herramienta de apoyo al aprendizaje y al desarrollo, manteniendo siempre el criterio propio, la revisión y la responsabilidad sobre el trabajo entregado.
 
 
 ## 4. Evidencias y trazabilidad
@@ -370,4 +374,4 @@ Los cambios se relacionan con los commits correspondientes del repositorio Git, 
 - **Commit [291b8fc](https://github.com/cascales27/proyecto-intermodular-reservas/commit/291b8fc):** ajuste de los estados visuales de validación del formulario de contacto.
 - **Commit [ed6e606](https://github.com/cascales27/proyecto-intermodular-reservas/commit/ed6e606):** incorporación de tres referencias de Landingfolio (Specify, Paperless y Frase) y documentación de sus criterios de selección y evidencias.
 
-La trazabilidad recoge las principales modificaciones del proyecto hasta el commit `ed6e606`. Los cambios se han documentado mediante intervenciones y referencias a commits, manteniendo la relación entre las decisiones tomadas, su implementación y las comprobaciones realizadas.
+La trazabilidad recoge las principales modificaciones del proyecto hasta el commit ed6e606. El documento se actualizó posteriormente mediante el commit c2d79c4, que no se incluye en la relación para evitar que la propia actualización de la trazabilidad genere una referencia recursiva. Los cambios se han documentado mediante intervenciones y referencias a commits, manteniendo la relación entre las decisiones tomadas, su implementación y las comprobaciones realizadas.
